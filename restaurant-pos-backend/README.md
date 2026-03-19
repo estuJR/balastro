@@ -111,3 +111,4 @@ categories ──< products ──< order_items >── orders >── payments
 - **ORM:** Sequelize 6
 - **Base de datos:** MySQL
 - **Auth (próximo):** JWT + bcryptjs
+# deploy
